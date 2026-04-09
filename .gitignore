@@ -1,0 +1,21 @@
+# History & logs
+fb_auto_post_history*.json
+*.log
+*.pid
+
+# Images generated
+fb_post_*.png
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Env
+.env
+*.env
