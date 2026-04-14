@@ -29,11 +29,12 @@ from pathlib import Path
 # --- Config ---
 CDP_PORT = 9225
 FB_GROUP_URL = "https://www.facebook.com/groups/905159068832307/"
-HISTORY_FILE = Path("/Users/user/scripts/fb_auto_post_history_v3.json")
-IMAGE_DIR = Path("/Users/user")
-NANO_BANANA = "/Users/user/.npm/_npx/87115a8ab6c363bd/node_modules/openclaw/skills/nano-banana-pro/scripts/generate_image.py"
+_SCRIPT_DIR = Path(__file__).parent
+HISTORY_FILE = _SCRIPT_DIR / "fb_auto_post_history_v3.json"
+IMAGE_DIR = Path.home() / "Desktop"
+NANO_BANANA = str(_SCRIPT_DIR / "scripts" / "generate_image.py")
 UV_BIN = os.path.expanduser("~/.local/bin/uv")
-LAST30DAYS = "/Users/user/skills/last30days/scripts/last30days.py"
+LAST30DAYS = os.path.expanduser("~/.claude/plugins/cache/last30days-skill/last30days/3.0.0/scripts/last30days.py")
 
 
 # ============================================================
