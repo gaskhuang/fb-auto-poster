@@ -21,10 +21,13 @@ def generate(prompt: str, filename: str, model_version: str = "2", resolution: s
         return 1
 
     # Select model based on version
+    # "2" = Nano Banana 2 = gemini-3.1-flash-image-preview
     if model_version == "2":
-        model_id = "gemini-2.0-flash-preview-image-generation"
+        model_id = "gemini-3.1-flash-image-preview"
+    elif model_version == "pro":
+        model_id = "gemini-3.1-pro-preview"
     else:
-        model_id = "imagen-3.0-generate-001"
+        model_id = "imagen-4.0-generate-001"
 
     # Resolution → aspect ratio / size hints
     resolution_map = {
